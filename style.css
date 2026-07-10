@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f8;
+    color: #2c3e50;
+}
+
+.area-conteudo {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+h3 {
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+header {
+    background-color: #2980b9;
+    color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+header nav {
+    display: inline-block;
+    float: right;
+    margin-top: 5px;
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #ecf0f1;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #f1c40f;
+}
+
+main section {
+    background: #ffffff;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.bloco-apresentacao {
+    display: flex;
+    align-items: center;
+}
+
+.foto-perfil {
+    max-width: 160px;
+    height: auto;
+    border-radius: 50%;
+    margin-right: 35px;
+    border: 4px solid #ecf0f1;
+}
+
+.resumo-pessoal p {
+    margin-bottom: 15px;
+}
+
+.minha-jornada ul {
+    list-style-type: square;
+    margin-bottom: 25px;
+    margin-left: 20px;
+}
+
+.minha-jornada li {
+    margin-bottom: 8px;
+}
+
+.meus-feitos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.cartao-experiencia {
+    border: 1px solid #e0e6ed;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    transition: transform 0.2s;
+}
+
+.cartao-experiencia:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.cartao-experiencia h3 a {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.cartao-experiencia h3 a:hover {
+    text-decoration: underline;
+}
+
+.periodo-destaque {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.visao-detalhada {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.foto-ilustrativa {
+    max-width: 150px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #dcdde1;
+}
+
+.resumo-projeto p {
+    margin-bottom: 10px;
+}
+
+.resumo-projeto p a {
+    color: #2980b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.resumo-projeto p a:hover {
+    text-decoration: underline;
+}
+
+.bloco-pergunta {
+    margin-bottom: 20px;
+}
+
+.bloco-pergunta label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #2980b9;
+    outline: none;
+}
+
+.botao-enviar {
+    background-color: #2980b9;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.botao-enviar:hover {
+    background-color: #1f6391;
+}
+
+.alerta-mensagem {
+    color: #e74c3c;
+    font-size: 14px;
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.escondido {
+    display: none !important;
+}
+
+#quadro-aviso {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tudo-certo {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 25px 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #f1c40f;
+    margin: 0 5px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    header nav {
+        float: none;
+        display: block;
+        margin-top: 15px;
+    }
+    
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .bloco-apresentacao, .visao-detalhada {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .foto-perfil, .foto-ilustrativa {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
